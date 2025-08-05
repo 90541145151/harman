@@ -1,0 +1,27 @@
+body {
+  background-color: white;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.preference-control {
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  margin-right: 10px;
+  font-size: 1.1rem;
+}
+
+select {
+  padding: 5px 10px;
+  font-size: 1rem;
+}
